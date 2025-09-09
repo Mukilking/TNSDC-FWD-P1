@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>mukil — Portfolio</title>
+  <style>
+    :root{
+      --bg:#0b0f19;        /* deep navy */
+      --panel:#111726;     /* card background */
+      --text:#e6e9f2;      /* primary text */
+      --muted:#9aa3b2;     /* secondary text */
+      --brand:#7c5cff;     /* accent */
+      --brand-2:#18c8ff;   /* accent 2 */
+      --ring: rgba(124,92,255,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(124,92,255,.12), transparent),
+                  radial-gradient(900px 500px at 90% 10%, rgba(24,200,255,.12), transparent),
+                  var(--bg);
+      color:var(--text);
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1080px; margin:0 auto; padding:24px}
+    /* Header */
+    header{position:sticky; top:0; backdrop-filter: saturate(140%) blur(10px); background: rgba(11,15,25,.6); border-bottom:1px solid rgba(230,233,242,.06); z-index:50}
+    nav{display:flex; align-items:center; justify-content:space-between; gap:12px}
+    .logo{font-weight:800; letter-spacing:.5px}
+    .navlinks{display:flex; gap:18px}
+    .navlinks a{padding:8px 10px; border-radius:10px}
+    .navlinks a:hover{background:rgba(230,233,242,.06)}
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:center; padding:64px 0}
+    .badge{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border:1px solid rgba(230,233,242,.12); border-radius:999px; color:var(--muted)}
+    .title{font-size:clamp(28px, 6vw, 56px); line-height:1.1; margin:14px 0}
+    .subtitle{color:var(--muted); font-size:clamp(14px, 2.5vw, 18px)}
+    .cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:22px}
+    .btn{padding:12px 16px; border-radius:12px; border:1px solid rgba(230,233,242,.12); background:linear-gradient(135deg, rgba(124,92,255,.12), rgba(24,200,255,.12)); cursor:pointer}
+    .btn.primary{background: linear-gradient(135deg, var(--brand), var(--brand-2)); border: none; color:#0b0f19; font-weight:700; box-shadow:0 10px 25px -10px var(--ring)}
+    .btn:hover{transform: translateY(-1px)}
+    .frame{background:var(--panel); border:1px solid rgba(230,233,242,.06); border-radius:18px; padding:18px; box-shadow: 0 20px 40px -20px rgba(0,0,0,.5)}
+    .avatar{width:100%; aspect-ratio:1/1; border-radius:16px; background:linear-gradient(135deg, rgba(124,92,255,.2), rgba(24,200,255,.2)); display:grid; place-items:center; font-size:56px; font-weight:800}
+    /* Sections */
+    section{padding:42px 0}
+    h2{font-size:28px; margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .grid{display:grid; grid-template-columns:repeat(12, 1fr); gap:18px}
+    .col-4{grid-column: span 4}
+    .col-6{grid-column: span 6}
+    .col-8{grid-column: span 8}
+    .card{background:var(--panel); border:1px solid rgba(230,233,242,.06); border-radius:16px; padding:16px}
+    .card:hover{border-color:rgba(124,92,255,.35)}
+    .list{display:flex; flex-wrap:wrap; gap:10px}
+    .tag{padding:6px 10px; border-radius:12px; border:1px solid rgba(230,233,242,.12); color:var(--muted)}
+    /* Footer */
+    footer{border-top:1px solid rgba(230,233,242,.06); color:var(--muted); padding:28px 0 40px}
+    /* Responsive */
+    @media (max-width: 880px){
+      .hero{grid-template-columns:1fr; padding-top:36px}
+      .grid{grid-template-columns:1fr}
+      .col-4,.col-6,.col-8{grid-column:auto}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Mukil</div>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <span class="badge">👋 Hi, I’m</span>
+        <h1 class="title">Mukil</h1>
+        <p class="subtitle"digital Portfolio.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="mailto:your.email@example.com">Email Me</a>
+          <a class="btn" href="#" download>Download Résumé</a>
+        </div>
+      </div>
+      <div class="frame">
+        <!-- Replace the initials below with your image or keep as monogram -->
+        <div class="avatar" aria-label="Profile image placeholder">Web development project</div>
+      </div>
+    </section><!-- ABOUT -->
+<section id="about">
+  <h2>About</h2>
+  <p class="muted">Write a 3–4 sentence summary about who you are, what you’re learning or working on, and what excites you. Keep it friendly and specific.</p>
+  <div class="grid">
+    <div class="card col-6">
+      <strong>Currently</strong>
+      <p class="muted">Studying B.Sc. Computer Science · Building mini‑projects in HTML/CSS/JS · Exploring Java & DB basics.</p>
+    </div>
+    <div class="card col-6">
+      <strong>Looking for</strong>
+      <p class="muted">Internships, freelance web work, and collaboration on open‑source or college fests.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="muted">Show 3–6 projects. Link to GitHub or live demos.</p>
+  <div class="grid">
+    <article class="card col-4">
+      <h3>Simple HTML Page</h3>
+      <p class="muted">A clean page with semantic HTML and responsive layout.</p>
+      <p><a href="#" target="_blank">Live</a> · <a href="#" target="_blank">Code</a></p>
+    </article>
+    <article class="card col-4">
+      <h3>Class Time‑Table</h3>
+      <p class="muted">Styled table and media elements; accessible & mobile‑friendly.</p>
+      <p><a href="#" target="_blank">Live</a> · <a href="#" target="_blank">Code</a></p>
+    </article>
+    <article class="card col-4">
+      <h3> Online Resume Builder</h3>
+      <p class="muted">Small Java program to compute grades and GPA.</p>
+      <p><a href="#" target="_blank">Readme</a></p>
+    </article>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="list">
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+    <span class="tag">JavaScript</span>
+    <span class="tag">Java</span>
+    <span class="tag">SQL</span>
+    <span class="tag">Git & GitHub</span>
+    <span class="tag">Responsive Design</span>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="grid">
+    <div class="card col-8">
+      <p class="muted">I’m open to internships and collaboration. Email me or ping me on social.</p>
+      <p>
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        · <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+        · <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <small>© <span id="year"></span> Mukil. All rights reserved.</small>
+    </div>
+  </footer>  <script>
+    // Auto‑set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const id=a.getAttribute('href');
+        const el=document.querySelector(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script></body>
+</html>
